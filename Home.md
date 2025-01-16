@@ -43,6 +43,8 @@ A Mono represents a single value or no value (0 or 1 element).
 * doOnError(Consumer<Throwable> action): Perform an action on error.
 
 ## Execution
+
 * block(): Block and return the value (avoid in non-blocking code).
+
 * subscribe(Consumer<T> onNext, Consumer<Throwable> onError, Runnable onComplete): Consume values.
 
